@@ -1,38 +1,22 @@
 # web-development-assignment2
 # My Portfolio Website
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
-![Responsive](https://img.shields.io/badge/Design-Responsive-blue)
-
 A responsive personal portfolio website built using **HTML5** and **CSS3**. This project is part of the **CSE103 Lab (LAB 3)** at K.R. Mangalam University. It extends the Lab 2 project by adding professional CSS styling: a colour theme, Google Fonts, a styled navigation bar, the box model, a styled skills table, custom buttons, fixed positioning, and responsive design.
-
----
 
 ## Table of Contents
 
-1. [Project Overview](#project-overview)
-2. [Objectives](#objectives)
-3. [Live Demo](#live-demo)
-4. [Screenshots](#screenshots)
-5. [Features](#features)
-6. [Page Sections](#page-sections)
-7. [Technologies Used](#technologies-used)
-8. [Project Structure](#project-structure)
-9. [CSS Concepts Implemented](#css-concepts-implemented)
-10. [Design Details](#design-details)
-11. [Responsive Design](#responsive-design)
-12. [Installation and Setup](#installation-and-setup)
-13. [How to Push to GitHub](#how-to-push-to-github)
-14. [Customization Guide](#customization-guide)
-15. [Browser Compatibility](#browser-compatibility)
-16. [Learning Outcomes](#learning-outcomes)
-17. [Future Improvements](#future-improvements)
-18. [Author](#author)
-19. [License](#license)
-
----
+ [Project Overview](#project-overview)
+ [Objectives](#objectives)
+ [Features](#features)
+ [Page Sections](#page-sections)
+ [Technologies Used](#technologies-used)
+ [Project Structure](#project-structure)
+ [CSS Concepts Implemented](#css-concepts-implemented)
+ [Design Details](#design-details)
+ [Responsive Design](#responsive-design)
+ [Customization Guide](#customization-guide)
+ [Learning Outcomes](#learning-outcomes)
+ [Author](#author)
 
 ## Project Overview
 
@@ -210,6 +194,3 @@ B.Tech in Computer Science and Engineering
 K.R. Mangalam University, Alwar, Rajasthan
 GitHub: [@dourish7](https://github.com/dourish7)
 
-## License
-
-This project is created for educational purposes as part of the CSE103 Lab coursework.
